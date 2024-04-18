@@ -1,5 +1,5 @@
 ## Centre d’interés
-Hem volgut agafar colors que poden transmetre l'atmosfera d'un bosc amb aquests colors marrons y verds
+Hem volgut agafar colors que poden transmetre l'atmosfera d'un bosc amb aquests colors marrons i verds
 
 ## Colors per el look & feel
 Aquí, s'ha triat el marró caoba com a color principal, perquè evoca la terra o els troncs d'arbres, i el verd com a color complementari, que és característic de la vegetació del bosc. Aquesta combinació de colors s'ha seleccionat per transmetre el sentiment d'estar immers en un entorn natural com un bosc.
