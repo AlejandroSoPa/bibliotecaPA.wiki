@@ -1,10 +1,11 @@
 ## Centre d’interés
-Hem volgut agafar colors que poden transmetre l'atmosfera d'un bosc amb aquests colors marrons i verds
+En aquest apartat, ens hem centrat en capturar l'essència d'un bosc mitjançant una combinació de colors. El blau turquesa brillant (#51d1f6) ens recorda els cels clars i les aigües tranquil·les, mentre que el blanc pur (#ffffff) simbolitza la netedat i la claror. Aquesta combinació busca transmetre una sensació de frescor, serenitat i claredat, evocant l'ambient relaxant d'un bosc.
 
 ## Colors per el look & feel
-Aquí, s'ha triat el marró caoba com a color principal, perquè evoca la terra o els troncs d'arbres, i el verd com a color complementari, que és característic de la vegetació del bosc. Aquesta combinació de colors s'ha seleccionat per transmetre el sentiment d'estar immers en un entorn natural com un bosc.
+En aquest apartat, hem seleccionat el blau turquesa brillant (#51d1f6) com a color principal per capturar la frescor i la serenitat associades amb un entorn natural com un bosc. A més, el blanc pur (#ffffff) s'ha triat com a color complementari per simbolitzar la netedat i la lluminositat. Aquesta combinació de colors busca establir una estètica moderna i relaxada, que convida a experimentar una sensació de calma i tranquil·litat en el context del producte o espai.
+
+<img src="https://github.com/AlejandroSoPa/bibliotecaPA/assets/96410501/eac222da-30f9-4254-9d1f-62a71bdb8f8d" alt="Descripción de la imagen" width="200">
+<img src="https://github.com/AlejandroSoPa/bibliotecaPA/assets/96410501/9dabe025-146d-4e43-8b52-dd3f49221042" alt="Descripción de la imagen" width="200">
 
 
-![image](https://github.com/AlejandroSoPa/bibliotecaPA/assets/96410501/be368c91-554c-48d0-b5c9-926d28c5de44) 
-![image](https://github.com/AlejandroSoPa/bibliotecaPA/assets/96410501/329afad7-330d-4ffa-976e-045e7ffc8a2f)
 
