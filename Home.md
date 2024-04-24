@@ -11,5 +11,9 @@ En aquest apartat, hem seleccionat el marró fosc caoba (#6c4f47) com a color pr
 <img src="https://github.com/AlejandroSoPa/bibliotecaPA/assets/96410501/d2547cd5-47c7-42d0-b981-0f82ab9742d2" alt="Descripción de la imagen" width="200">
 <img src="https://github.com/AlejandroSoPa/bibliotecaPA/assets/96410501/6bdb442f-ed51-4ae3-a85e-ba3c2afcc08e" alt="Descripción de la imagen" width="200">
 
+## Base de dades
+![DiagramaBibliotecaBD](https://github.com/AlejandroSoPa/bibliotecaPA/assets/95918617/f25495ec-4f9d-4a81-9b3a-81207449614d)
+
+
 
 
