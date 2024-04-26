@@ -12,6 +12,8 @@ En aquest apartat, hem seleccionat el marró fosc caoba (#6c4f47) com a color pr
 <img src="https://github.com/AlejandroSoPa/bibliotecaPA/assets/96410501/6bdb442f-ed51-4ae3-a85e-ba3c2afcc08e" alt="Descripción de la imagen" width="200">
 
 ## Base de dades
+Esta seria nuestra base de datos para almacenar: usuarios (con roles, fecha de nacimiento, centro, ciclo, imagen), articulos, tiposArticulos (libro, CD, DVD, Blu-ray, dispositivo), ejemplares, reservas, préstamos, peticiones, registros.
+
 ![DiagramaBibliotecaBD](https://github.com/AlejandroSoPa/bibliotecaPA/assets/95918617/f25495ec-4f9d-4a81-9b3a-81207449614d)
 
 
